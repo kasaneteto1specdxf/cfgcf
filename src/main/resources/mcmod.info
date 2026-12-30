@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "velocity",
+    "name": "Velocity",
+    "description": "Client-side local velocity impulse adjustment for Minecraft 1.8.9.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["Velocity"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
